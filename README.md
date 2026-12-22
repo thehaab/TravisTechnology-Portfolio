@@ -4,7 +4,7 @@
 
 ## Live websites
 
-[Case studies](#selected-projects) · [Maintenance guides](operations.md) · [Code examples](examples)
+[Case studies](#selected-projects) · [Logo design](#logo-design) · [Maintenance guides](operations.md) · [Code examples](examples)
 
 Select a title or either screenshot to visit the live site. Captured December 21, 2026 in Chromium at 1440 × 960 and 390 × 844.
 
@@ -22,7 +22,7 @@ Find repair services, upcoming events and volunteer roles on one nonprofit site.
 
 <a href="https://communitycyclesseguin.org/"><img src="screenshots/community-cycles-desktop.jpg" width="74%" alt="Community Cycles Seguin homepage on desktop"></a> <a href="https://communitycyclesseguin.org/"><img src="screenshots/community-cycles-mobile.jpg" width="22.8%" alt="Community Cycles Seguin homepage on mobile"></a>
 
-<sub>[Read the technical case study →](#02--community-cycles-seguin)</sub>
+<sub>[Read the technical case study →](#03--community-cycles-seguin)</sub>
 
 ### [Charlie’s Daughter](https://charliesdaughter.restaurant/)
 
@@ -42,7 +42,7 @@ Follow the path from a technology problem to service options, pricing and a help
 
 <a href="https://travistechnology.net/"><img src="screenshots/travis-technology-desktop.jpg" width="74%" alt="Travis Technology homepage on desktop"></a> <a href="https://travistechnology.net/"><img src="screenshots/travis-technology-mobile.jpg" width="22.8%" alt="Travis Technology homepage on mobile"></a>
 
-<sub>[Read the technical case study →](#03--travis-technology)</sub>
+<sub>[Read the technical case study →](#04--travis-technology)</sub>
 
 ## Selected projects
 
@@ -55,7 +55,16 @@ I customized the Astra theme, built plugins for the club and reorganized navigat
 
 [See the sample WordPress shortcode](examples/hall-schedule.php) · [Review the test plan](operations.md#event-page-review)
 
-### 02 · Community Cycles Seguin
+### 02 · Connect Guadalupe
+**Project leadership · Web development · Logo design · Community outreach**
+
+I started with a practical problem for Guadalupe County service providers. Some people knew which agency to call. Others remembered a person’s name but couldn’t remember where they worked. I built a directory that let users browse by organization or search by name.
+
+That directory grew into Connect Guadalupe, a community initiative connecting nonprofits and service providers. I designed the logo and led technical planning for a shared resource hub. The November 2024 issue of *The Seguin Spark!* introduced the project and identified me as the developer. The original contact directory remains private.
+
+[Connect Guadalupe on Facebook](https://www.facebook.com/ConnectGuadalupe/) · [Read the announcement in The Seguin Spark! (PDF, page 3)](https://www.seguinedc.com/media/userfiles/subsite_89/files/The%20Seguin%20Spark%21%20Workforce%20Newsletter%20-%20November%202024.pdf#page=3)
+
+### 03 · Community Cycles Seguin
 **Nonprofit website · Newsletter campaigns · Volunteer coordination**
 
 I built the website and manage the newsletter for a volunteer-run bicycle nonprofit. The public site gives visitors a place to find events and support the organization. The newsletter lets us take updates directly to subscribers. Behind the scenes, I introduced volunteer and inventory tracking tools.
@@ -64,7 +73,7 @@ For a schedule change, I would update the website first, then link to that page 
 
 [Current website](https://communitycyclesseguin.org/) · [Earlier version, archived source](https://github.com/thehaab/communitycycles) · [Sample mailing checklist](operations.md#newsletter-and-domain-checks)
 
-### 03 · Travis Technology
+### 04 · Travis Technology
 **Stripe · E-commerce · Workflow automation**
 
 I connected my business website to Stripe and automated the payment workflow. One question I use when reviewing a checkout is what happens if a customer pays and closes the browser before the confirmation page loads.
@@ -83,7 +92,7 @@ flowchart TD
 
 [Separate public storefront project](https://github.com/thehaab/eCommerceAppFE) · [Companion Express API](https://github.com/thehaab/eCommerceAppBE)
 
-### 04 · Front-desk billing system
+### 05 · Front-desk billing system
 **Windows IIS · PHP · SQLite · Remote support**
 
 After a migration, staff needed to find older invoices. I compared imported customer, invoice, payment and line-item records. Two spellings of the same customer name explained why a single search missed relevant transactions.
@@ -92,12 +101,9 @@ I traced the paid invoices back to their records and gave staff the information 
 
 [Try the SQLite example](examples/invoices.sql) with fictional records. It searches both names and totals payments before joining them to invoices, so a split payment does not duplicate the invoice.
 
-### 05 · Guadalupe County Interagency Directory
-**JavaScript · HTML · Community resources**
+## Logo design
 
-Some visitors know the agency they need. Others remember only a person’s name. I built a directory that supports both approaches. It groups contacts under alphabetized organizations and filters names without regard to capitalization.
-
-The directory runs in the browser. I keep its source repository private because it contains contact information.
+I designed the logos for **Travis Technology**, **Connect Guadalupe** and **Fox Den Games**. For Fox Den Games, I also prepared a usage guide covering full-color, monochrome and reversed versions for different backgrounds.
 
 ## Independent demonstration
 
