@@ -97,9 +97,7 @@ I traced the paid invoices back to their records and gave staff the information 
 
 Some visitors know the agency they need. Others remember only a person’s name. I built a directory that supports both approaches. It groups contacts under alphabetized organizations and filters names without regard to capitalization.
 
-The directory runs in the browser. That keeps hosting simple and makes it suitable only for information approved for public distribution.
-
-[Browse the directory implementation](https://github.com/thehaab/GuadalupeInteragency/blob/main/script.js)
+The directory runs in the browser. I keep its source repository private because it contains contact information.
 
 ## Independent demonstration
 
