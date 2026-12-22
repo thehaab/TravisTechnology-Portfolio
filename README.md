@@ -4,6 +4,8 @@
 
 I build and maintain websites for nonprofits and small businesses. I also support the people behind them, from volunteers sending newsletters to staff tracking down a missing invoice.
 
+[Interactive portfolio](https://travistechnology.net/resume/) · [Two-page PDF](https://travistechnology.net/resume/Travis_Technology_Portfolio.pdf) · [Design gallery](https://travistechnology.net/resume/studio.html) · [Contact Travis](mailto:travis@travistechnology.net)
+
 [Case studies](#selected-projects) · [Logo design](#logo-design) · [Maintenance guides](operations.md) · [Code examples](examples)
 
 **Featured work · [Front-desk billing system](#05--front-desk-billing-system)**
@@ -11,6 +13,9 @@ I build and maintain websites for nonprofits and small businesses. I also suppor
 I designed and support the software a small business uses to prepare invoices and monthly statements. [See how I handled a missing invoice](#05--front-desk-billing-system) or [review a sample month-end checklist](operations.md#month-end-billing-support).
 
 **Explore other projects**
+
+- [Review a production maintenance record](#hosting-maintenance) with backup and verification steps.
+- [Explore 3D terrain](#evergreen-terrain-intelligence) and a [wearable prototype](#wear-os-time-tracker).
 
 - [Help visitors find the right event](#01--mcqueeney-lions-club) with WordPress and Google Calendar.
 - [Connect local service providers](#02--connect-guadalupe) through a searchable directory.
@@ -129,6 +134,42 @@ I’m building a business application that lets organizations share a codebase w
 The customer module filters searches by organization and writes an audit event when a record is created or updated. I separated customer management, authorization, audit logging and branding into Rust modules so a change to one organization’s visual identity can stay separate from the rules for accessing records.
 
 The source repository is private.
+
+## Hosting maintenance
+
+**Production work · December 2026 · AI-assisted administration**
+
+A review of a hosting account with 11 sites identified deployment archives and older file copies in public directories. Some downloads were intentional. Before moving files, we checked site references and kept linked downloads and operational tools in place.
+
+| Step | Evidence |
+| --- | --- |
+| Preserve | Confirmed scheduled snapshots and made separate WordPress file and database backups. |
+| Archive | Moved 28 files across six sites to private storage, verified SHA-256 checksums and recorded recovery instructions. |
+| Update | A plugin required a newer WordPress version. Updated core, checked database status and core integrity, then retried the plugin. Six plugins and three themes were updated overall. |
+| Check | Six homepages and three additional pages returned HTTP 200. These checks established availability. Full workflow and restore tests were outside this maintenance pass. |
+
+The [sample change record](operations.md#change-and-rollback-record) and [volunteer handoff guide](operations.md#volunteer-access-and-handoff) use fictional scenarios. Production logs and private paths stay off this page.
+
+## Evergreen Terrain Intelligence
+
+**ETI-3D · Geospatial software · In development**
+
+I wanted to see how a hillside changes beneath the trees. The prototype uses a parcel identifier to locate the boundary, identify overlapping USGS elevation tiles and build an interactive bare-earth model.
+
+![Cropped terrain view showing a valley floor and sloping banks](https://travistechnology.net/resume/terrain.webp)
+
+In a Washington test, four LiDAR-derived tiles at 0.4572 m grid spacing covered the entire parcel. That measures coverage for one test area. It does not establish survey accuracy or nationwide availability. The wider map interface is still in development.
+
+## Wear OS time tracker
+
+**Experimental · Android and Wear OS**
+
+I built task timers with elapsed-time tracking, daily totals and corrections. Voice commands depended too much on exact wording. The practical test was whether I could log an interruption without stopping to remember a command. That limitation is why I describe it as a prototype.
+
+## Client websites
+
+- [Charlie’s Daughter](https://charliesdaughter.restaurant/) combines a mobile menu with a mini-golf game. The menu is available independently of the game.
+- [Green Spoke Cycles](https://travistechnology.net/GreenSpokeCycles/) combines repair requests, mobile photo uploads, OAuth sign-in and an administration panel.
 
 ## Logo design
 
