@@ -6,13 +6,16 @@ I build and maintain websites for nonprofits and small businesses. I also suppor
 
 [Case studies](#selected-projects) · [Logo design](#logo-design) · [Maintenance guides](operations.md) · [Code examples](examples)
 
-**Start with a task**
+**Featured work · [Front-desk billing system](#05--front-desk-billing-system)**
+
+I designed and support the software a small business uses to prepare invoices and monthly statements. [See how I handled a missing invoice](#05--front-desk-billing-system) or [review a sample month-end checklist](operations.md#month-end-billing-support).
+
+**Explore other projects**
 
 - [Help visitors find the right event](#01--mcqueeney-lions-club) with WordPress and Google Calendar.
 - [Connect local service providers](#02--connect-guadalupe) through a searchable directory.
 - [Keep volunteers informed](#03--community-cycles-seguin) through a website and newsletter.
 - [Connect checkout to payment processing](#04--travis-technology) with Stripe.
-- [Trace missing invoices](#05--front-desk-billing-system) after a database migration.
 - [Track changes to customer records](#06--business-platform) in a Rust and PostgreSQL application.
 
 ## Live websites
@@ -106,9 +109,15 @@ flowchart TD
 ### 05 · Front-desk billing system
 **Windows IIS · PHP · SQLite · Remote support**
 
-After a migration, staff needed to find older invoices. I compared imported customer, invoice, payment and line-item records. Two versions of the same customer name explained why a single search missed relevant transactions.
+I built and maintain a PHP billing application on Windows IIS with separate production and staging environments. I work directly with the people who prepare estimates, print invoices and send monthly statements.
 
-I traced the paid invoices back to their records and gave staff the information they needed without asking them to interpret database output. I also checked HTTPS access to the PHP login page in an environment with separate staging and production applications.
+**Recovering an invoice.** A staff member converted an estimate and got an error when trying to open the invoice. I recovered the invoice within 39 minutes of the report and asked the staff member to try editing and printing it. Later that day we reviewed the printout together to see why it ran onto a second page.
+
+**Checking the limits of a search.** Staff were looking for a particular job and had already ruled out two invoices. I searched the current database and archived records under two variations of the customer’s name. Both searches led back to the known invoices. I explained what I had checked and that I couldn’t verify another match.
+
+**Planning for month-end.** After a statement issue one month, I contacted the front desk on the morning of the next billing deadline to let them know when I could help. That gave staff a chance to plan around my availability.
+
+[Review a sample month-end support checklist](operations.md#month-end-billing-support)
 
 [Try the SQLite example](examples/invoices.sql) with fictional records. It searches both names and totals payments before joining them to invoices, so a split payment does not duplicate the invoice.
 
