@@ -13,6 +13,7 @@ I build and maintain websites for nonprofits and small businesses. I also suppor
 - [Keep volunteers informed](#03--community-cycles-seguin) through a website and newsletter.
 - [Connect checkout to payment processing](#04--travis-technology) with Stripe.
 - [Trace missing invoices](#05--front-desk-billing-system) after a database migration.
+- [Track changes to customer records](#06--business-platform) in a Rust and PostgreSQL application.
 
 ## Live websites
 
@@ -110,6 +111,15 @@ After a migration, staff needed to find older invoices. I compared imported cust
 I traced the paid invoices back to their records and gave staff the information they needed without asking them to interpret database output. I also checked HTTPS access to the PHP login page in an environment with separate staging and production applications.
 
 [Try the SQLite example](examples/invoices.sql) with fictional records. It searches both names and totals payments before joining them to invoices, so a split payment does not duplicate the invoice.
+
+### 06 · Business Platform
+**Rust · PostgreSQL · Application design · In development**
+
+I’m building a business application that lets organizations share a codebase while keeping their customer records separate. A useful test case is two organizations with customers who have the same name. A search should return only the records belonging to the organization the user is working in.
+
+The customer module filters searches by organization and writes an audit event when a record is created or updated. I separated customer management, authorization, audit logging and branding into Rust modules so a change to one organization’s visual identity can stay separate from the rules for accessing records.
+
+The source repository is private.
 
 ## Logo design
 
