@@ -103,6 +103,12 @@ I traced the paid invoices back to their records and gave staff the information 
 
 ## Logo design
 
+| Travis Technology | Connect Guadalupe |
+|:--:|:--:|
+| ![Travis Technology interlocking green mark](logos/travis-technology.png) | ![Connect Guadalupe interlocking C and G wordmark](logos/connect-guadalupe.png) |
+| **Fox Den Games · Horizontal** | **Fox Den Games · Stacked** |
+| ![Fox Den Games horizontal logo](logos/fox-den-horizontal.png) | ![Fox Den Games stacked logo](logos/fox-den-stacked.png) |
+
 I designed the logos for **Travis Technology**, **Connect Guadalupe** and **Fox Den Games**. For Fox Den Games, I also prepared a usage guide covering full-color, monochrome and reversed versions for different backgrounds.
 
 ## Independent demonstration
