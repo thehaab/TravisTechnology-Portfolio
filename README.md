@@ -2,11 +2,21 @@
 
 **Travis Church · Web development and systems administration · Seguin, Texas**
 
-## Live websites
+I build and maintain websites for nonprofits and small businesses. I also support the people behind them, from volunteers sending newsletters to staff tracking down a missing invoice.
 
 [Case studies](#selected-projects) · [Logo design](#logo-design) · [Maintenance guides](operations.md) · [Code examples](examples)
 
-Select a title or either screenshot to visit the live site. Captured December 21, 2026 in Chromium at 1440 × 960 and 390 × 844.
+**Start with a task**
+
+- [Help visitors find the right event](#01--mcqueeney-lions-club) with WordPress and Google Calendar.
+- [Connect local service providers](#02--connect-guadalupe) through a searchable directory.
+- [Keep volunteers informed](#03--community-cycles-seguin) through a website and newsletter.
+- [Connect checkout to payment processing](#04--travis-technology) with Stripe.
+- [Trace missing invoices](#05--front-desk-billing-system) after a database migration.
+
+## Live websites
+
+Select a title or screenshot to visit the site. Desktop and mobile views captured December 21, 2026.
 
 ### [McQueeney Lions Club](https://mcqueeneylionsclub.org/)
 
@@ -51,7 +61,7 @@ Follow the path from a technology problem to service options, pricing and a help
 
 People looking for the hall sometimes found information about a visiting event instead. Even people who reached the right site needed different answers. A player wanted to know when to arrive. A renter wanted to know how many people the hall could accommodate and what it would cost.
 
-I customized the Astra theme, built plugins for the club and reorganized navigation around those tasks. I grouped doors, sales and play times on one bingo page, embedded a calendar and collected rental terms in one place. I also corrected public listing information that confused the venue with an event.
+I customized the Astra theme, built plugins for the club and reorganized navigation around those tasks. I grouped the times for doors opening, ticket sales and the first game on one bingo page, embedded a calendar and collected rental terms in one place. I also corrected public listing information that confused the venue with an event.
 
 [See the sample WordPress shortcode](examples/hall-schedule.php) · [Review the test plan](operations.md#event-page-review)
 
@@ -67,11 +77,11 @@ That directory grew into Connect Guadalupe, a community initiative connecting no
 ### 03 · Community Cycles Seguin
 **Nonprofit website · Newsletter campaigns · Volunteer coordination**
 
-I built the website and manage the newsletter for a volunteer-run bicycle nonprofit. The public site gives visitors a place to find events and support the organization. The newsletter lets us take updates directly to subscribers. Behind the scenes, I introduced volunteer and inventory tracking tools.
+As president of Community Cycles Seguin, I manage email campaigns for the newsletter and built the public website. Visitors can look up repair services, find events and choose a volunteer role. I also introduced tools for tracking volunteers and inventory.
 
-For a schedule change, I would update the website first, then link to that page from the newsletter. If a date changes again, volunteers have one public page to correct.
+The [sample mailing checklist](operations.md#newsletter-and-domain-checks) covers a distinction that matters for nonprofits. A newsletter goes out to subscribers. A discussion list also needs decisions about who can reply, see addresses and read past messages.
 
-[Current website](https://communitycyclesseguin.org/) · [Earlier version, archived source](https://github.com/thehaab/communitycycles) · [Sample mailing checklist](operations.md#newsletter-and-domain-checks)
+[Current website](https://communitycyclesseguin.org/) · [Earlier version, archived source](https://github.com/thehaab/communitycycles)
 
 ### 04 · Travis Technology
 **Stripe · E-commerce · Workflow automation**
@@ -95,7 +105,7 @@ flowchart TD
 ### 05 · Front-desk billing system
 **Windows IIS · PHP · SQLite · Remote support**
 
-After a migration, staff needed to find older invoices. I compared imported customer, invoice, payment and line-item records. Two spellings of the same customer name explained why a single search missed relevant transactions.
+After a migration, staff needed to find older invoices. I compared imported customer, invoice, payment and line-item records. Two versions of the same customer name explained why a single search missed relevant transactions.
 
 I traced the paid invoices back to their records and gave staff the information they needed without asking them to interpret database output. I also checked HTTPS access to the PHP login page in an environment with separate staging and production applications.
 
