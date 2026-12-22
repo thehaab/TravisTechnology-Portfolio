@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="Arial,sans-serif" fill="#143e38">
+<title>Fictional Riverbend Hall schedule design</title>
+<rect width="960" height="330" fill="#f5f3ec" rx="16"/>
+<text x="44" y="45" font-size="19" font-weight="bold">Riverbend Community Hall</text>
+<text x="915" y="45" text-anchor="end" font-size="14" letter-spacing="2">DESIGN STUDY  /  FICTIONAL VENUE</text>
+<path d="M44 67H916" stroke="#b5c4b8"/>
+<text x="44" y="132" font-family="Georgia,serif" font-size="52">Plan your visit</text>
+<rect x="44" y="164" width="872" height="126" rx="13" fill="#12483f"/>
+<g fill="#b9e0d4" font-size="17"><text x="74" y="214" letter-spacing="1">EVERY THURSDAY</text><text x="450" y="214">Doors open</text><text x="606" y="214">Sales begin</text><text x="762" y="214">First game</text></g>
+<g fill="white" font-size="25"><text x="74" y="253" font-family="Georgia,serif" font-size="34">Community bingo</text><text x="450" y="253">5:30 PM</text><text x="606" y="253">6:00 PM</text><text x="762" y="253">7:30 PM</text></g></svg>

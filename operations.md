@@ -1,0 +1,47 @@
+# Sample maintenance and handoff guides
+
+These are example procedures for a small organization. Adapt them to the hosting provider and agree on the change window, decision maker and acceptable downtime before starting.
+
+## WordPress maintenance
+
+- [ ] Record the site owner, maintenance window and current WordPress, PHP, theme and plugin versions. Confirm the organization controls account recovery and that each administrator uses an individual account with MFA.
+- [ ] Identify the tasks that must keep working. For a hall, check the calendar, booking inquiry and mobile navigation before making changes.
+- [ ] Capture a matching database and file backup. Confirm a recent restore test succeeded before proceeding.
+- [ ] Apply updates on staging in small groups. Repeat the task checks while signed out and review application errors. Stop for broken forms, missing content or new errors.
+- [ ] With approval, repeat the tested changes in production. Clear relevant caches, repeat the checks and confirm receipt of a test inquiry with the designated recipient.
+- [ ] Record versions, results, outstanding issues and the next owner. If a critical task fails, stop deployment and follow the agreed recovery plan.
+
+## Backup and recovery drill
+
+1. Agree on the maximum data loss and downtime the organization can tolerate. Record the backup timestamp, storage location reference and restore start time.
+2. Restore the database, uploads, themes, plugins and required configuration into an isolated environment. Disable outbound email, payment actions and scheduled jobs before starting the restored application.
+3. Verify a recent post, an older image, a known test account and a representative form. Check that the test environment has no production callbacks.
+4. Compare the actual restore duration and recovered data timestamp to the agreed targets. Record gaps and assign a retest date.
+5. Remove the temporary copy according to retention policy. A production rollback requires separate approval and a plan to preserve orders or submissions received since the backup.
+
+## Newsletter and domain checks
+
+- [ ] Confirm the audience and sender. A newsletter is one-way communication. For a discussion list, also define who may post, see addresses, moderate and read archives.
+- [ ] Record existing DNS values and TTLs in the organization’s change log. Inventory authorized senders before changing SPF. Confirm the provider’s DKIM selector and DMARC reporting destination.
+- [ ] Send to test accounts at two providers. Inspect received message headers for SPF, DKIM and DMARC results and alignment with the visible From domain. Investigate failures before expanding delivery.
+- [ ] Check links, reply routing, recipient privacy, unsubscribe behavior and suppression of removed addresses. For discussion lists, test replies and archive access with a nonmember account.
+- [ ] Pilot with a small group. Pause on unexpected address disclosure or delivery failures. Restore previous settings if needed and recheck after DNS caches expire. Share aggregate results without subscriber addresses.
+
+## Event page review
+
+Open [events.html](examples/events.html) locally. At phone and desktop widths, check that each time stays with its label. Use Tab and Enter to open both questions without a mouse.
+
+The [shortcode plugin](examples/hall-schedule.php) is an independent WordPress example. It uses the active theme for styling. It has not been tested in WordPress. On a disposable staging site, place the file in its own folder under `wp-content/plugins`, activate Hall Schedule Example and insert a Shortcode block.
+
+| Input | Expected result |
+| --- | --- |
+| `[tt_hall]` | Thursday with doors at 5:30 PM, sales at 6 PM and play at 7:30 PM |
+| `[tt_hall day="Friday" start="20:00"]` | Friday with play at 8 PM |
+| `[tt_hall sales="25:00"]` | Schedule unavailable message |
+| `[tt_hall start="17:00"]` | Schedule unavailable because play precedes sales |
+
+The example assumes a same-day event in venue local time. Deactivate and remove the plugin after testing.
+
+## Example handoff
+
+> The calendar update passed on desktop. The mobile menu still hides the booking link, so I held the release. The current public site is unchanged. I’ll retest the menu with the site coordinator before scheduling another release.
