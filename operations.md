@@ -59,3 +59,25 @@ Sample checklist for a small office. Keep customer details in the approved priva
 **Sample handoff with fictional details**
 
 > The invoice opens again. Alex will check print preview before the 3 p.m. statement run. I’ll check back at 2 p.m. and keep the request open until Alex confirms the totals and page layout.
+
+## Volunteer access and handoff
+
+Sample procedure for a rotating committee position.
+
+1. Ask the committee lead to confirm the incoming and outgoing volunteers, the effective date and which lists, calendars and folders the role needs.
+2. Inventory ownership before removing access. Transfer files, recurring meetings and recovery responsibilities to organization-controlled accounts.
+3. Grant the incoming volunteer individual access with only the permissions needed. Set up multifactor authentication and document who can help recover access.
+4. With test accounts, check what an ordinary member can see in the directory, message headers, replies and archives. Check that a former member cannot read restricted content.
+5. Revoke the outgoing volunteer’s role, forwarding rules, active sessions and shared links where appropriate. Review any shared credentials and rotate them if needed.
+6. Record sign-off and unresolved work in the private change log. Keep names, addresses and membership lists out of public documentation.
+
+## Change and rollback record
+
+| Field | Example for a fictional organization |
+| --- | --- |
+| Change | Update a calendar plugin before the next registration period |
+| Owner | Site administrator, with the events coordinator testing |
+| Before | Save database and site files, verify the restore point and capture the event page on mobile |
+| Stop condition | A published event disappears or a test registration fails |
+| Recovery | Pause registrations, preserve new submissions, restore the prior plugin and compatible data in staging, verify, then apply the approved recovery to production |
+| Close | Confirm the next event, registration receipt and mobile view with the coordinator. Record any remaining issue and the next update time. |
