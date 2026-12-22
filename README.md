@@ -2,13 +2,17 @@
 
 **Travis Church · Web development and systems administration · Seguin, Texas**
 
-I help small businesses and nonprofits maintain the systems they use every day. These five projects range from helping a visitor find the right event time to helping a staff member recover an invoice after a migration.
+## Live websites
 
-[Selected projects](#selected-projects) · [Maintenance guides](operations.md) · [Code samples](examples) · [Business website](https://travistechnology.net)
+| Visit the site | What to look for |
+| --- | --- |
+| [McQueeney Lions Club](https://mcqueeneylionsclub.org/) | See how the venue separates hall rentals, the booking calendar and weekly bingo. |
+| [Community Cycles Seguin](https://communitycyclesseguin.org/) | Find repair services, upcoming events and volunteer roles on one nonprofit site. |
+| [Charlie’s Daughter](https://charliesdaughter.restaurant/) | Browse the restaurant menu and try the mini-golf game at the bottom of the page. |
+| [Green Spoke Cycles](https://travistechnology.net/GreenSpokeCycles/) | Compare repair services, browse available bikes and find the service request form. |
+| [Travis Technology](https://travistechnology.net/) | Follow the path from a technology problem to service options, pricing and a help request. |
 
-![Design mockup for a fictional community hall showing three separate event times](examples/design.svg)
-
-*Design study for the [standalone event page](examples/events.html). The venue is fictional. The code samples were created for this portfolio with AI assistance.*
+[Desktop and mobile previews](https://travistechnology.net/web-design/) · [Five case studies](#selected-projects) · [Maintenance guides](operations.md) · [Code samples](examples)
 
 ## Selected projects
 
@@ -28,7 +32,7 @@ I built the website and manage the newsletter for a volunteer-run bicycle nonpro
 
 For a schedule change, I would update the website first, then link to that page from the newsletter. If a date changes again, volunteers have one public page to correct.
 
-[Archived website source](https://github.com/thehaab/communitycycles) · [Sample mailing checklist](operations.md#newsletter-and-domain-checks)
+[Current website](https://communitycyclesseguin.org/) · [Earlier version, archived source](https://github.com/thehaab/communitycycles) · [Sample mailing checklist](operations.md#newsletter-and-domain-checks)
 
 ### 03 · Travis Technology
 **Stripe · E-commerce · Workflow automation**
@@ -66,6 +70,12 @@ Some visitors know the agency they need. Others remember only a person’s name.
 The directory runs in the browser. That keeps hosting simple and makes it suitable only for information approved for public distribution.
 
 [Browse the directory implementation](https://github.com/thehaab/GuadalupeInteragency/blob/main/script.js)
+
+## Independent demonstration
+
+![Design mockup for a fictional community hall showing three separate event times](examples/design.svg)
+
+*Design study for the [standalone event page](examples/events.html). The venue is fictional. The code samples were created for this portfolio with AI assistance.*
 
 ## Working with client information
 
