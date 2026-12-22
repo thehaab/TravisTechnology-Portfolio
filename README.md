@@ -4,15 +4,39 @@
 
 ## Live websites
 
-| Visit the site | What to look for |
-| --- | --- |
-| [McQueeney Lions Club](https://mcqueeneylionsclub.org/) | See how the venue separates hall rentals, the booking calendar and weekly bingo. |
-| [Community Cycles Seguin](https://communitycyclesseguin.org/) | Find repair services, upcoming events and volunteer roles on one nonprofit site. |
-| [Charlie’s Daughter](https://charliesdaughter.restaurant/) | Browse the restaurant menu and try the mini-golf game at the bottom of the page. |
-| [Green Spoke Cycles](https://travistechnology.net/GreenSpokeCycles/) | Compare repair services, browse available bikes and find the service request form. |
-| [Travis Technology](https://travistechnology.net/) | Follow the path from a technology problem to service options, pricing and a help request. |
+[Case studies](#selected-projects) · [Maintenance guides](operations.md) · [Code examples](examples)
 
-[Desktop and mobile previews](https://travistechnology.net/web-design/) · [Five case studies](#selected-projects) · [Maintenance guides](operations.md) · [Code samples](examples)
+Select a project title to visit the site or a screenshot to see it at full size. Captured December 21, 2026 in Chromium at 1440 × 960 and 390 × 844.
+
+### [McQueeney Lions Club](https://mcqueeneylionsclub.org/)
+
+See how the venue separates hall rentals, the booking calendar and weekly bingo.
+
+<a href="screenshots/mcqueeney-desktop.jpg"><img src="screenshots/mcqueeney-desktop.jpg" width="74%" alt="McQueeney Lions Club homepage on desktop"></a> <a href="screenshots/mcqueeney-mobile.jpg"><img src="screenshots/mcqueeney-mobile.jpg" width="22.8%" alt="McQueeney Lions Club homepage on mobile"></a>
+
+### [Community Cycles Seguin](https://communitycyclesseguin.org/)
+
+Find repair services, upcoming events and volunteer roles on one nonprofit site.
+
+<a href="screenshots/community-cycles-desktop.jpg"><img src="screenshots/community-cycles-desktop.jpg" width="74%" alt="Community Cycles Seguin homepage on desktop"></a> <a href="screenshots/community-cycles-mobile.jpg"><img src="screenshots/community-cycles-mobile.jpg" width="22.8%" alt="Community Cycles Seguin homepage on mobile"></a>
+
+### [Charlie’s Daughter](https://charliesdaughter.restaurant/)
+
+Browse the restaurant menu and try the mini-golf game at the bottom of the page.
+
+<a href="screenshots/charlies-daughter-desktop.jpg"><img src="screenshots/charlies-daughter-desktop.jpg" width="74%" alt="Charlie’s Daughter homepage on desktop"></a> <a href="screenshots/charlies-daughter-mobile.jpg"><img src="screenshots/charlies-daughter-mobile.jpg" width="22.8%" alt="Charlie’s Daughter homepage on mobile"></a>
+
+### [Green Spoke Cycles](https://travistechnology.net/GreenSpokeCycles/)
+
+Compare repair services, browse available bikes and find the service request form.
+
+<a href="screenshots/green-spoke-desktop.jpg"><img src="screenshots/green-spoke-desktop.jpg" width="74%" alt="Green Spoke Cycles homepage on desktop"></a> <a href="screenshots/green-spoke-mobile.jpg"><img src="screenshots/green-spoke-mobile.jpg" width="22.8%" alt="Green Spoke Cycles homepage on mobile"></a>
+
+### [Travis Technology](https://travistechnology.net/)
+
+Follow the path from a technology problem to service options, pricing and a help request.
+
+<a href="screenshots/travis-technology-desktop.jpg"><img src="screenshots/travis-technology-desktop.jpg" width="74%" alt="Travis Technology homepage on desktop"></a> <a href="screenshots/travis-technology-mobile.jpg"><img src="screenshots/travis-technology-mobile.jpg" width="22.8%" alt="Travis Technology homepage on mobile"></a>
 
 ## Selected projects
 
