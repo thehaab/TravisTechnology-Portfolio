@@ -45,3 +45,17 @@ The example assumes a same-day event in venue local time. Deactivate and remove 
 ## Example handoff
 
 > The calendar update passed on desktop. The mobile menu still hides the booking link, so I held the release. The current public site is unchanged. I’ll retest the menu with the site coordinator before scheduling another release.
+
+## Month-end billing support
+
+Sample checklist for a small office. Keep customer details in the approved private system.
+
+- [ ] Before statements go out, ask who is running billing, when they need to finish and which issues could delay them. Share support availability and a backup contact if one is available.
+- [ ] Log each request with an owner, the affected task, a private record reference and the next update time. Set a reminder. Send an update even if the investigation is still open.
+- [ ] For a missing invoice, check draft and converted records first. Search current and archived records under alternate names. Distinguish duplicate backup copies from distinct transactions.
+- [ ] Before changing data, preserve the original and confirm permission. Test the proposed correction in staging. For a mailed statement, retain the issued version and document the approved adjustment.
+- [ ] Ask the person who reported the problem to repeat the affected task. Record what they verified and what remains open. If a lookup yields no match, describe the search scope and ask for another identifying detail.
+
+**Sample handoff with fictional details**
+
+> The invoice opens again. Alex will check print preview before the 3 p.m. statement run. I’ll check back at 2 p.m. and keep the request open until Alex confirms the totals and page layout.
